@@ -16,11 +16,17 @@ interaktive Karte sowie als Balkendiagramm.
   Quelle: https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Bevoelkerungsstand/_inhalt.html
 
 ## Ergebnisse
-- Interaktive Karte: `output/elektroautos_karte.html`
+
+### 🗺️ Interaktive Karten (direkt im Browser öffnen)
+- **[Karte 1: Elektroautos absolut nach Bundesland](https://issijohn.github.io/Projekt_11/output/elektroautos_karte.html)**  
+  Zeigt die absolute Anzahl der Elektroautos pro Bundesland.
+
+- **[Karte 2: Elektroautos pro 1000 Einwohner](https://issijohn.github.io/Projekt_11/output/elektroautos_pro_einwohner_karte.html)**  
+  Zeigt die Elektroauto-Dichte im Verhältnis zur Bevölkerung.
+
+### 📊 Diagramm
 - Balkendiagramm: `output/diagramm_pro_einwohner.png`
 
-## Ausführung
-1. Virtual Environment aktivieren: `.venv\Scripts\activate`
-2. Benötigte Pakete installieren: `pip install -r requirements.txt`
-3. Jupyter Notebook öffnen: `notebooks/elektroautos_karte.ipynb`
-4. Alle Zellen ausführen: **Run All**
+### 📁 Dateien im Repository
+- Interaktive Karten: `output/elektroautos_karte.html`, `output/elektroautos_pro_einwohner_karte.html`
+- Notebook: `notebooks/elektroautos_karte.ipynb`
